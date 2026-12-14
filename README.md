@@ -10,10 +10,7 @@
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=thumuss&locale=en&mode=daily&theme=dark&hide_border=true&border_radius=5&date_format=j/n[/Y]" height="130" alt="GitHub streak" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=thumuss&locale=en&hide_title=true&layout=compact&card_width=320&langs_count=5&theme=dark&hide_border=true" height="150" alt="Top languages" />
-  <img src="https://github-profile-trophy.vercel.app/?username=thumuss&theme=onedark&margin-w=10&no-frame=true&column=3" height="120" alt="Trophies" />
 </div>
-
-<br>
 
 <img align="right" height="200" src="https://media.tenor.com/K_75XqYil5MAAAAM/cat-kitten.gif" alt="cat gif"/>
 
@@ -57,49 +54,3 @@
 
 - 🏢 [**bot-apartment-crous**](https://github.com/Thumuss/bot-apartment-crous): <br>
   <em>Automates checking the availability of CROUS student apartments.</em>
-
-- 🐚 [**yash**](https://github.com/Thumuss/yash): <br>
-  <em>Yet An other SHell — A side project for <a href="https://thumus.eu">thumus.eu</a>, emulating Bash by using a custom backend interface to process and execute commands.</em>
-
----
-
-## 🎲 Fun Facts
-
-<p align="center" style="font-size:1.2em">
-  🎮 Gamer | 👾 Clair Obscur fan | 🐈 4 cats | ☕ Coffee addict
-</p>
-
----
-
-## 🔥 Now
-
-<p align="center" style="font-size:1.1em">
-  🛡️ Currently working with <b>Traefik</b> for reverse proxy and load balancing,<br>
-  📊 integrating <b>Prometheus</b> for advanced metrics and monitoring,<br>
-  🐳 deploying and scaling with <b>Docker Swarm</b> and <b>Kubernetes</b> for container orchestration,<br>
-  🎩 all running on a custom <b>Arch Linux</b> server-based infrastructure.<br>
-</p>
-
----
-
-## 📫 Get in Touch
-
-<div align="center">
-  <b>Let's connect!</b><br>
-  <a href="mailto:contact@thumus.eu" target="_blank">
-    <img src="https://img.shields.io/badge/Email%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="26" alt="Email" />
-  </a>
-  &nbsp;
-  <a href="https://thumus.eu" target="_blank">
-    <img src="https://img.shields.io/badge/🌐%20Visit%20my%20website-009e51?style=for-the-badge&logo=firefox-browser&logoColor=white" height="26" alt="Website" />
-  </a>
-</div>
-<p align="center">
-  Feel free to reach out for collaboration, project ideas, or just to say hi!
-</p>
-
----
-
-<p align="center">
-  <em>Always learning, always building. Thanks for stopping by! 🌱</em>
-</p>
